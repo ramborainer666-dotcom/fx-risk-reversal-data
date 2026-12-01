@@ -6,13 +6,13 @@
   ],
   "goal_reached": false,
   "last_check": {
-    "date": "20261127",
-    "checked_utc": "2026-11-28T01:58:57.360868+00:00",
+    "date": "20261130",
+    "checked_utc": "2026-12-01T08:58:06.883931+00:00",
     "status": "ERROR",
     "product": "EURUSD",
     "expiration": "Z26",
     "reporttype": "P",
-    "error": "ValueError: falsche oder leere Monats-/Call-Put-Gruppen"
+    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "note": "Read-only test; no trading data imported, website API is undocumented."
 }
