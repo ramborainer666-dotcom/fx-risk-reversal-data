@@ -138,5 +138,14 @@
     "expiration": "Z26",
     "reporttype": "P",
     "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "date": "20261204",
+    "checked_utc": "2026-12-05T01:47:43.794164+00:00",
+    "status": "ERROR",
+    "product": "EURUSD",
+    "expiration": "Z26",
+    "reporttype": "P",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
   }
 ]
