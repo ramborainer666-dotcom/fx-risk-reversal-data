@@ -246,5 +246,14 @@
     "expiration": "Z26",
     "reporttype": "P",
     "error": "ValueError: falsche oder leere Monats-/Call-Put-Gruppen"
+  },
+  {
+    "date": "20261222",
+    "checked_utc": "2026-12-22T23:49:52.628105+00:00",
+    "status": "ERROR",
+    "product": "EURUSD",
+    "expiration": "Z26",
+    "reporttype": "P",
+    "error": "ValueError: falsche oder leere Monats-/Call-Put-Gruppen"
   }
 ]
